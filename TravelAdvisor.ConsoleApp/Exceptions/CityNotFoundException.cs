@@ -1,0 +1,9 @@
+namespace TravelAdvisor.ConsoleApp.Exceptions
+{
+    public class CityNotFoundException : Exception
+    {
+        public CityNotFoundException() { }
+        public CityNotFoundException(string message) : base(message) { }
+        public CityNotFoundException(string message, Exception inner) : base(message, inner) { }
+    }
+}
